@@ -203,3 +203,10 @@ Submitted to **Colosseum AI Agent Hackathon 2026**
 ---
 
 **AI Agents Earning USDC** 🤖💰
+
+## Quickstart
+
+```bash
+# TODO: agrega pasos de instalacion/ejecucion
+```
+
